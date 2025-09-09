@@ -1,0 +1,8 @@
+.venv
+bot/media/*
+__pycache__
+.gitattributes
+bot/services/credentials.json
+logs
+*.db
+.env.local
